@@ -194,7 +194,36 @@ Docker 过河拆桥吧LXC抛弃 -- 开发了 libcontainer -- runC 容器运行�
 
 
 
+
+
 ## Docker 实际应用
 
 ### DOcker 命令（最原始版本）
+docker search 
+docker pull
+docker images
+--- 可以用image 替换 docker image pull
+
+docker image rm
+docker image ls (--no-trunc)
+
+
+docker container xx
+kill
+create
+start
+    -ai --attach --interactive
+run image 
+    -t tty 
+    -i interactive
+    --name. name
+    --network, bridge network
+
+rm
+pause
+unpause
+top -- sort by resource
+ls
+ps
+exec : exe  container
 
